@@ -255,7 +255,7 @@ footer a:hover{color:var(--text)}
   <div class="navrow">
     <div class="name"><span class="led"></span>NIKHIL CHARY SRIRAMOJU</div>
     <nav class="links" aria-label="Primary">
-      <a href="#agents">Agents</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#github">GitHub</a><a href="#creds">Credentials</a><a href="#path">Path</a><a href="#contact">Contact</a>
+      <a href="#agents">Agents</a><a href="#cnn">CNN</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#github">GitHub</a><a href="#creds">Credentials</a><a href="#path">Path</a><a href="#contact">Contact</a>
     </nav>
     <div class="navtools">
       <button class="iconbtn" id="themeBtn" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
@@ -263,7 +263,7 @@ footer a:hover{color:var(--text)}
     </div>
   </div>
   <nav class="mnav" aria-label="Sections">
-    <a href="#agents">Agents</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#github">GitHub</a><a href="#creds">Credentials</a><a href="#path">Path</a><a href="#contact">Contact</a>
+    <a href="#agents">Agents</a><a href="#cnn">CNN</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#github">GitHub</a><a href="#creds">Credentials</a><a href="#path">Path</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -314,6 +314,16 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 
+<section id="cnn" class="reveal">
+  <h2>// cnn vision lab</h2>
+  <p class="lead">Pick a photo. A pretrained CNN (MobileNet) labels it inside your browser; the image is never uploaded.</p>
+  <div class="card">
+    <input type="file" id="cnnFile" accept="image/*" class="field" aria-label="Choose an image">
+    <img id="cnnImg" alt="Selected image preview" style="display:none;max-width:100%;max-height:260px;border-radius:10px">
+    <div class="trace" id="cnnOut" aria-live="polite"></div>
+  </div>
+</section>
+
 <section id="stack" class="reveal">
   <h2>// core stack &amp; ai skills</h2>
   <div class="bento" id="skillGrid"></div>
@@ -357,8 +367,8 @@ footer a:hover{color:var(--text)}
 <section id="path" class="reveal">
   <h2>// experience &amp; education</h2>
   <div class="milestones">
-    <div class="m"><div class="when">Aug – Sep 2026 · 6 weeks</div><h4>Machine Learning Engineer Intern — Yuva Intern (NSDC)</h4><p>Applied ML engineering under a national skilling program; weekly deliverables starting with an end-to-end ML pipeline plan.</p></div>
-    <div class="m"><div class="when">Prior</div><h4>Data Analytics &amp; Software Engineering Intern — Thiranex</h4><p>Analytics and full-stack feature work, including a JWT + MongoDB + Socket.io task manager.</p></div>
+    <div class="m"><div class="when">Jul – Aug 2026</div><h4>Data Analytics Intern — Thiranex</h4><p>Completed internship, 19 Jul to 18 Aug 2026.</p></div>
+    <div class="m"><div class="when">Jul – Aug 2026</div><h4>Graphic Designing Intern — Thiranex</h4><p>Completed internship, 29 Jul to 28 Aug 2026.</p></div>
     <div class="m"><div class="when">Simulations</div><h4>Forage virtual job simulations</h4><p>Datacom software engineering, Clifford Chance cybersecurity, Latham &amp; Watkins data &amp; tech transactions.</p></div>
     <div class="m"><div class="when">2023 – 2027</div><h4>B.Tech, Computer Science &amp; Engineering — Vaagdevi College of Engineering</h4><p>Warangal, Telangana. Final year; mini project: NeuroScan AI.</p></div>
   </div>
@@ -400,11 +410,12 @@ footer a:hover{color:var(--text)}
 </main>
 
 <footer><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;width:100%">
-  <span>© 2026 NIKHIL CHARY SRIRAMOJU · built with plain HTML/CSS/JS</span>
+  <span>© 2026 NIKHIL CHARY SRIRAMOJU · HTML/CSS/JS · FastAPI · Docker</span>
   <div style="display:flex;gap:16px">
     <a href="https://github.com/Nikhil-creat" rel="noopener">GitHub</a>
     <a href="https://in.linkedin.com/in/nikhil-chary-sriramoju-95041b38a" rel="noopener">LinkedIn</a>
     <a href="mailto:sriramojunikhil66@gmail.com">Email</a>
+    <a href="#cnn">CNN lab</a>
     <a href="#top">Top ↑</a>
   </div>
 </div></footer>
@@ -589,16 +600,7 @@ function openDrawer(id){
 function closeDrawer(){$('drawerBg').classList.remove('open'); if(lastFocus&&lastFocus.focus){lastFocus.focus();lastFocus=null}}
 
 /* ============ STATUS ============ */
-const services = [
-  {name:'CircleUp API',host:'Render',status:'up',latency:'118ms'},
-  {name:'Codelint',host:'Vercel',status:'up',latency:'64ms'},
-  {name:'TrustGuard AI',host:'inference endpoint',status:'up',latency:'99.9% uptime'},
-];
-$('statusList').innerHTML = services.map(s=>{
-  const bars = Array.from({length:14},()=>Math.round(6+Math.random()*14)).map(h=>`<i style="height:${h}px"></i>`).join('');
-  return `<div class="srow"><div><div class="sname">${esc(s.name)}</div><div class="smeta">${esc(s.host)}</div></div>
-  <div style="display:flex;align-items:center"><div class="pill up"><span class="dot"></span>operational · ${esc(s.latency)}</div><div class="spark" aria-hidden="true">${bars}</div></div></div>`;
-}).join('');
+$('statusList').innerHTML = '<div class="srow"><div><div class="sname">Portfolio API</div><div class="smeta">FastAPI backend</div></div><div class="pill" id="apiPill">checking…</div></div>';
 
 /* ============ GITHUB LIVE FEED ============ */
 (function(){
@@ -634,8 +636,8 @@ const KB = [
   {id:'fullstack', sec:'work', title:'Full-stack', text:'Full-stack work includes CircleUp, a React Native social app with Socket.io chat, presigned S3 uploads and JWT auth, plus Django, FastAPI, Node.js and Next.js backends and frontends.', kw:'fullstack frontend backend web app mobile react next django fastapi node circleup'},
   {id:'tooling', sec:'work', title:'Developer tooling', text:'Codelint is a Python AST-based static analysis tool that catches structural code issues before they ship.', kw:'codelint static analysis lint ast developer tool'},
   {id:'skills', sec:'stack', title:'Skills', text:'Core skills: Python, Java, JavaScript, C, C++ and SQL; FastAPI, Django, Node.js; scikit-learn, FAISS, LangGraph; Docker and CI/CD; PostgreSQL, MySQL, MongoDB and Redis; React, Next.js and Power BI.', kw:'skill skills technologies tech stack languages tools frameworks know proficient'},
-  {id:'analytics', sec:'stack', title:'Data analytics', text:'Data analytics toolkit: Python with pandas, SQL, Power BI and Excel, applied during the Thiranex data analytics and software engineering internship.', kw:'data analytics analyst pandas power bi excel sql dashboard'},
-  {id:'experience', sec:'path', title:'Experience', text:'Experience: a six-week Machine Learning Engineer internship with Yuva Intern (NSDC) in August and September 2026, a data analytics and software engineering internship at Thiranex, and Forage job simulations with Datacom, Clifford Chance and Latham & Watkins.', kw:'experience internship intern work history yuva nsdc thiranex forage job'},
+  {id:'analytics', sec:'stack', title:'Data analytics', text:'Data analytics toolkit: Python with pandas, SQL, Power BI and Excel, applied during the Thiranex data analytics internship.', kw:'data analytics analyst pandas power bi excel sql dashboard'},
+  {id:'experience', sec:'path', title:'Experience', text:'Experience: completed Data Analytics and Graphic Designing internships at Thiranex in July and August 2026, plus Forage job simulations with Datacom, Clifford Chance and Latham & Watkins.', kw:'experience internship intern work history thiranex forage job'},
   {id:'certs', sec:'creds', title:'Credentials', text:'The credential log lists 33 credentials across cloud and cybersecurity, data and AI, automation and robotics, software engineering and consulting simulations; in total he has earned 100+ certificates and completed 5+ internships and micro-internships.', kw:'certificate certification certified credentials badges ibm nasscom uiPath reliance forage courses'},
   {id:'contact', sec:'contact', title:'Contact', text:'Contact Nikhil by email at sriramojunikhil66@gmail.com, on GitHub at github.com/Nikhil-creat, or through LinkedIn.', kw:'contact email mail reach linkedin github message connect'},
   {id:'meta', sec:'agents', title:'About this assistant', text:'This assistant is a small retrieval engine that runs entirely in your browser: it scans for prompt injection, plans, retrieves with BM25 over portfolio facts and answers from them. It does not call a language model or send your question anywhere.', kw:'assistant bot how work works built llm model chatgpt claude ai demo'}
@@ -729,8 +731,8 @@ function buildResume(){
     <p><b>B.Tech, Computer Science &amp; Engineering</b> — Vaagdevi College of Engineering, 2023 – 2027</p>
     <h2>Experience</h2>
     <ul>
-      <li><b>Machine Learning Engineer Intern</b> — Yuva Intern (NSDC), Aug – Sep 2026 (6 weeks)</li>
-      <li><b>Data Analytics &amp; Software Engineering Intern</b> — Thiranex</li>
+      <li><b>Data Analytics Intern</b> — Thiranex, Jul – Aug 2026</li>
+      <li><b>Graphic Designing Intern</b> — Thiranex, Jul – Aug 2026</li>
       <li><b>Forage virtual job simulations</b> — Datacom (software engineering), Clifford Chance (cybersecurity), Latham &amp; Watkins (data &amp; tech transactions)</li>
     </ul>
     <h2>Projects</h2>
@@ -797,5 +799,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){closeTerm();closeDrawer()}
 });
 </script>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

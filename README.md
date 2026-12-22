@@ -32,3 +32,11 @@ All content lives at the top of the `<script>`: the `projects` and `skills` arra
 
 ## Local preview
 Just open `index.html` in any browser — no server required.
+
+## Full-stack mode
+
+- Frontend: `index.html`, `app.js`, `config.js` (agent UI, CNN lab with MobileNet in the browser)
+- Backend: FastAPI in `backend/` (guardrail, BM25 RAG, optional LLM, contact storage)
+- Run: `docker compose up --build`, then open http://localhost:8000
+- Without Docker: `pip install -r backend/requirements.txt && uvicorn backend.main:app`
+- Env: `LLM_API_KEY`, `LLM_MODEL` (optional), `ADMIN_TOKEN` (read messages at `/api/messages`)

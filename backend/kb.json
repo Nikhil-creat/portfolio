@@ -1,0 +1,128 @@
+[
+ {
+  "id": "about",
+  "sec": "top",
+  "title": "About",
+  "text": "Nikhil Chary Sriramoju is a final-year B.Tech CSE student at Vaagdevi College of Engineering in Warangal, Telangana, who builds distributed systems, ML pipelines and agentic AI systems and ships them end to end.",
+  "kw": "who introduction summary profile background"
+ },
+ {
+  "id": "projects",
+  "sec": "work",
+  "title": "Projects overview",
+  "text": "Projects: AgentShield-X (AI security), Omni-Cloud Sentinel (multi-agent cloud ops), NeuroScan AI (explainable brain MRI), DistWorkspace (Raft + CRDT), TrustGuard AI (fraud and risk), ChurnScope (churn prediction), AI PDF Chatbot (RAG), CircleUp (full-stack mobile) and Codelint (static analysis).",
+  "kw": "projects portfolio shipped list all built made showcase"
+ },
+ {
+  "id": "availability",
+  "sec": "contact",
+  "title": "Availability",
+  "text": "Nikhil is open to software engineer, AI engineering and machine learning internships starting in 2027.",
+  "kw": "hire hiring open internship role job opportunity available looking"
+ },
+ {
+  "id": "education",
+  "sec": "path",
+  "title": "Education",
+  "text": "B.Tech in Computer Science and Engineering at Vaagdevi College of Engineering, 2023 to 2027, based in Warangal, Telangana.",
+  "kw": "college university degree study studying graduation btech"
+ },
+ {
+  "id": "agentic",
+  "sec": "agents",
+  "title": "Agentic AI",
+  "text": "Agentic AI work centres on Omni-Cloud Sentinel, a LangGraph multi-agent platform with FinOps, DevSecOps, incident copilot, CI/CD gate and self-healing Kubernetes agents, using tool calling and a supervisor that routes tasks to specialist agents.",
+  "kw": "agent agents agentic multi-agent langgraph autonomous tool orchestration sentinel"
+ },
+ {
+  "id": "security",
+  "sec": "work",
+  "title": "AI security",
+  "text": "AgentShield-X is a zero-trust security and governance layer for LLM, RAG and multi-agent systems with prompt-injection guardrails, a sandbox for tool execution and a tamper-evident Merkle audit ledger.",
+  "kw": "security safety guardrails injection sandbox audit ledger merkle zero-trust agentshield governance"
+ },
+ {
+  "id": "rag",
+  "sec": "work",
+  "title": "RAG and retrieval",
+  "text": "RAG experience includes the AI PDF Chatbot with local sentence-transformer embeddings and a FAISS index, a RAG module for clinical context in NeuroScan AI, and the BM25 retrieval that powers this assistant.",
+  "kw": "rag retrieval embeddings vector faiss chatbot pdf search llm"
+ },
+ {
+  "id": "neuroscan",
+  "sec": "work",
+  "title": "NeuroScan AI",
+  "text": "NeuroScan AI is an explainable brain MRI decision-support project: a CNN classifies tumor, Alzheimer's and normal scans, Grad-CAM shows the evidence, and RAG adds clinical context. It is his final-year mini project and a research prototype, not a medical device.",
+  "kw": "mri brain medical healthcare cnn grad-cam deep learning mini project diagnosis"
+ },
+ {
+  "id": "distributed",
+  "sec": "work",
+  "title": "Distributed systems",
+  "text": "DistWorkspace is a real-time collaborative workspace with a from-scratch Raft key-value store, an RGA CRDT text editor, a Kafka-style event broker and async TCP transport, with 15 of 15 tests passing.",
+  "kw": "raft crdt consensus kafka distributed systems tcp workspace"
+ },
+ {
+  "id": "ml",
+  "sec": "work",
+  "title": "Machine learning",
+  "text": "TrustGuard AI combines a gradient-boosting forgery classifier (PR-AUC 0.839) with an Isolation Forest anomaly ensemble over 18K+ records. ChurnScope is an end-to-end churn prediction pipeline comparing three scikit-learn models.",
+  "kw": "ml machine learning model classifier fraud anomaly churn scikit-learn trustguard churnscope"
+ },
+ {
+  "id": "fullstack",
+  "sec": "work",
+  "title": "Full-stack",
+  "text": "Full-stack work includes CircleUp, a React Native social app with Socket.io chat, presigned S3 uploads and JWT auth, plus Django, FastAPI, Node.js and Next.js backends and frontends.",
+  "kw": "fullstack frontend backend web app mobile react next django fastapi node circleup"
+ },
+ {
+  "id": "tooling",
+  "sec": "work",
+  "title": "Developer tooling",
+  "text": "Codelint is a Python AST-based static analysis tool that catches structural code issues before they ship.",
+  "kw": "codelint static analysis lint ast developer tool"
+ },
+ {
+  "id": "skills",
+  "sec": "stack",
+  "title": "Skills",
+  "text": "Core skills: Python, Java, JavaScript, C, C++ and SQL; FastAPI, Django, Node.js; scikit-learn, FAISS, LangGraph; Docker and CI/CD; PostgreSQL, MySQL, MongoDB and Redis; React, Next.js and Power BI.",
+  "kw": "skill skills technologies tech stack languages tools frameworks know proficient"
+ },
+ {
+  "id": "analytics",
+  "sec": "stack",
+  "title": "Data analytics",
+  "text": "Data analytics toolkit: Python with pandas, SQL, Power BI and Excel, applied during the Thiranex data analytics internship.",
+  "kw": "data analytics analyst pandas power bi excel sql dashboard"
+ },
+ {
+  "id": "experience",
+  "sec": "path",
+  "title": "Experience",
+  "text": "Experience: completed Data Analytics and Graphic Designing internships at Thiranex in July and August 2026, plus Forage job simulations with Datacom, Clifford Chance and Latham & Watkins.",
+  "kw": "experience internship intern work history thiranex forage job"
+ },
+ {
+  "id": "certs",
+  "sec": "creds",
+  "title": "Credentials",
+  "text": "The credential log lists 33 credentials across cloud and cybersecurity, data and AI, automation and robotics, software engineering and consulting simulations; in total he has earned 100+ certificates and completed 5+ internships and micro-internships.",
+  "kw": "certificate certification certified credentials badges ibm nasscom uiPath reliance forage courses"
+ },
+ {
+  "id": "contact",
+  "sec": "contact",
+  "title": "Contact",
+  "text": "Contact Nikhil by email at sriramojunikhil66@gmail.com, on GitHub at github.com/Nikhil-creat, or through LinkedIn.",
+  "kw": "contact email mail reach linkedin github message connect"
+ },
+ {
+  "id": "meta",
+  "sec": "agents",
+  "title": "About this assistant",
+  "text": "This assistant runs on a FastAPI backend: it scans for prompt injection, retrieves portfolio facts with BM25 and answers from them, using a language model only if one is configured.",
+  "kw": "assistant bot how work works built llm model chatgpt claude ai demo"
+ }
+]

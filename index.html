@@ -423,7 +423,7 @@ footer a:hover{color:var(--text)}
 <noscript>
 <div class="wrap" style="padding:24px;position:relative;z-index:2">
 <h2>Nikhil Chary Sriramoju — Systems &amp; AI Engineer</h2>
-<p>Final-year B.Tech CSE student (Vaagdevi College of Engineering, Warangal). Projects: AgentShield-X, Omni-Cloud Sentinel, NeuroScan AI, TrustGuard AI, DistWorkspace, CircleUp, Codelint, AI PDF Chatbot, ChurnScope. Enable JavaScript for the interactive portfolio. Contact: sriramojunikhil66@gmail.com · github.com/Nikhil-creat</p>
+<p>Final-year B.Tech CSE student (Vaagdevi College of Engineering, Warangal). Projects: AgentShield-X, Omni-Cloud Sentinel, NeuroScan AI, TrustGuard AI, DistWorkspace, CircleUp, Codelint, AI PDF Chatbot, ChurnScope, Sentinel-X, StreamGuard, Attestra. Enable JavaScript for the interactive portfolio. Contact: sriramojunikhil66@gmail.com · github.com/Nikhil-creat</p>
 </div>
 </noscript>
 
@@ -446,6 +446,12 @@ footer a:hover{color:var(--text)}
 <script>
 /* ============ DATA ============ */
 const projects = [
+  {id:'sentinelx', name:'Sentinel-X', tag:'ai-security', repo:'https://github.com/Nikhil-creat/sentinel-x', desc:'AI cyber defense platform: a CNN inspects suspicious files, RAG recalls threat intelligence, an LLM reasons over both and an agent contains the incident.', stack:['CNN','RAG','Agentic AI','LLM','Docker'],
+    flow:'suspicious file\n  -> CNN inspection\n  -> RAG over threat intelligence\n  -> LLM reasoning\n  -> agent contains the incident'},
+  {id:'streamguard', name:'StreamGuard', tag:'ai-ml', repo:'https://github.com/Nikhil-creat/streamguard', desc:'Real-time fraud detection pipeline with Kafka, Airflow, dbt and Delta Lake, a CNN scorer and an agentic RAG investigator.', stack:['Kafka','Airflow','dbt','Delta Lake','LangGraph','Qdrant'],
+    flow:'transaction stream (Kafka)\n  -> CNN scorer\n  -> agentic RAG investigator\n  -> Delta Lake / dbt models'},
+  {id:'attestra', name:'Attestra', tag:'agentic-ai', repo:'https://github.com/Nikhil-creat/attestra', desc:'AI agents that draft cited answers to security questionnaires from your own policies, critic-checked and human-approved.', stack:['LangGraph','FastAPI','pgvector','Python'],
+    flow:'questionnaire (XLSX)\n  -> agents draft cited answers\n  -> critic check\n  -> human approval\n  -> XLSX export'},
   {id:'agentshield', name:'AgentShield-X', tag:'ai-security', wip:true, desc:'Zero-trust security and governance layer for LLM, RAG and multi-agent systems: policy guardrails, sandboxed tool execution and a tamper-evident Merkle audit ledger.', stack:['FastAPI','Guardrails','Sandbox','Merkle ledger','Zero-trust'],
     flow:'agent / LLM request\n  -> zero-trust gateway (identity + policy)\n  -> guardrails (prompt-injection, PII, policy checks)\n  -> sandboxed tool execution\n  -> Merkle audit ledger (tamper-evident log)\n  -> verified response'},
   {id:'sentinel', name:'Omni-Cloud Sentinel', tag:'agentic-ai', wip:true, desc:'Multi-agent cloud operations platform: FinOps cost optimizer, DevSecOps engine, incident copilot, CI/CD gate and self-healing Kubernetes, orchestrated with LangGraph behind FastAPI and a Next.js frontend, plus an assistant chatbot.', stack:['LangGraph','FastAPI','Next.js','Kubernetes','Groq / Gemini'],
@@ -624,7 +630,7 @@ $('statusList').innerHTML = '<div class="srow"><div><div class="sname">Portfolio
 /*ENGINE-START*/
 const KB = [
   {id:'about', sec:'top', title:'About', text:'Nikhil Chary Sriramoju is a final-year B.Tech CSE student at Vaagdevi College of Engineering in Warangal, Telangana, who builds distributed systems, ML pipelines and agentic AI systems and ships them end to end.', kw:'who introduction summary profile background'},
-  {id:'projects', sec:'work', title:'Projects overview', text:'Projects: AgentShield-X (AI security), Omni-Cloud Sentinel (multi-agent cloud ops), NeuroScan AI (explainable brain MRI), DistWorkspace (Raft + CRDT), TrustGuard AI (fraud and risk), ChurnScope (churn prediction), AI PDF Chatbot (RAG), CircleUp (full-stack mobile) and Codelint (static analysis).', kw:'projects portfolio shipped list all built made showcase'},
+  {id:'projects', sec:'work', title:'Projects overview', text:'Projects: AgentShield-X (AI security), Omni-Cloud Sentinel (multi-agent cloud ops), NeuroScan AI (explainable brain MRI), DistWorkspace (Raft + CRDT), TrustGuard AI (fraud and risk), ChurnScope (churn prediction), AI PDF Chatbot (RAG), CircleUp (full-stack mobile) and Codelint (static analysis). Also Sentinel-X (AI cyber defense), StreamGuard (real-time fraud pipeline) and Attestra (security questionnaire agents).', kw:'projects portfolio shipped list all built made showcase'},
   {id:'availability', sec:'contact', title:'Availability', text:'Nikhil is open to software engineer, AI engineering and machine learning internships starting in 2027.', kw:'hire hiring open internship role job opportunity available looking'},
   {id:'education', sec:'path', title:'Education', text:'B.Tech in Computer Science and Engineering at Vaagdevi College of Engineering, 2023 to 2027, based in Warangal, Telangana.', kw:'college university degree study studying graduation btech'},
   {id:'agentic', sec:'agents', title:'Agentic AI', text:'Agentic AI work centres on Omni-Cloud Sentinel, a LangGraph multi-agent platform with FinOps, DevSecOps, incident copilot, CI/CD gate and self-healing Kubernetes agents, using tool calling and a supervisor that routes tasks to specialist agents.', kw:'agent agents agentic multi-agent langgraph autonomous tool orchestration sentinel'},

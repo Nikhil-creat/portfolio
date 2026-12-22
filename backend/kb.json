@@ -10,7 +10,7 @@
   "id": "projects",
   "sec": "work",
   "title": "Projects overview",
-  "text": "Projects: AgentShield-X (AI security), Omni-Cloud Sentinel (multi-agent cloud ops), NeuroScan AI (explainable brain MRI), DistWorkspace (Raft + CRDT), TrustGuard AI (fraud and risk), ChurnScope (churn prediction), AI PDF Chatbot (RAG), CircleUp (full-stack mobile) and Codelint (static analysis).",
+  "text": "Projects: AgentShield-X (AI security), Omni-Cloud Sentinel (multi-agent cloud ops), NeuroScan AI (explainable brain MRI), DistWorkspace (Raft + CRDT), TrustGuard AI (fraud and risk), ChurnScope (churn prediction), AI PDF Chatbot (RAG), CircleUp (full-stack mobile) and Codelint (static analysis). Also Sentinel-X (AI cyber defense), StreamGuard (real-time fraud pipeline) and Attestra (security questionnaire agents).",
   "kw": "projects portfolio shipped list all built made showcase"
  },
  {
